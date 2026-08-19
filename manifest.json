@@ -1,0 +1,21 @@
+{
+  "id": "mobile_pc",
+  "name": "Mobile PC",
+  "version": "0.1.0",
+  "api": 2,
+  "entry": "main.lua",
+  "profile": "content",
+  "games": [
+    "gen1",
+    "gen2"
+  ],
+  "category": "QOL",
+  "priority": 40,
+  "author": "jramiresbrito",
+  "dependencies": [],
+  "permissions": [
+    "engine_internals"
+  ],
+  "github": "jramiresbrito/mobile-pc",
+  "description": "Puts PC at the top of the START menu so the storage system opens wherever you are standing. Hands off to the game's own PC, so boxes, MAIL and item storage behave exactly as they do in a Pokemon Center. Red/Blue/Yellow and Gold."
+}

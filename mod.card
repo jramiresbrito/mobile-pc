@@ -1,0 +1,17 @@
+-- Sharing metadata.  Read by tooling and the manager detail pane; never by
+-- the loader's merge.
+return {
+  summary = "PC at the top of the START menu: the storage system opens wherever you are standing, on Red/Blue/Yellow and Gold. It hands off to the game's own PC, so boxes, MAIL and item storage behave exactly as they do at a Pokemon Center.",
+  author = "jramiresbrito",
+  tags = { "quality-of-life", "start-menu", "storage", "pc" },
+  differences = {
+    added = {
+      "a PC row at position 1 of the START menu, which opens the storage system from any map -- indoors, in caves, mid-route",
+    },
+    unchanged = {
+      "the PC itself: WITHDRAW, DEPOSIT, CHANGE BOX, MOVE POKeMON W/O MAIL, MAIL BOX and the item PC are the engine's own screens, not reimplementations",
+      "every other START menu row, and the order they appear in",
+      "the PC in a Pokemon Center, which still works the way it always did",
+    },
+  },
+}

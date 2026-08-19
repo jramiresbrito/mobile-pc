@@ -1,0 +1,7 @@
+# Local game options copied in while testing.
+options.lua
+options.lua*.bak
+options.lua.tmp
+
+# Packaged builds.
+*.zip
