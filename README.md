@@ -27,11 +27,28 @@ every row there.
 
 ## Install
 
-1. Copy the `mobile_pc` folder into your game's `mods/` folder.
-2. Start the game, then **START → MODS → Mobile PC → enable**.
-3. Restart.
+**[Download the latest `mobile_pc-*.zip` from Releases](https://github.com/jramiresbrito/mobile-pc/releases/latest)**
+
+Then, in Gen1Recomp++:
+
+1. Open the **mods** tab (the jigsaw-piece button at the top).
+2. Click **Import mod .zip** and pick the file — or just **drop the .zip onto
+   the launcher window**.
+3. Tick **Enable for** the games you want it on.
+4. Start the game.
 
 Press START. **PC** is the first row.
+
+### Updating
+
+**MODS -> Check for updates** finds new releases on its own — the manifest
+points at this repository, so the launcher reads its releases and offers the
+newer version in place.
+
+### Installing from source
+
+Copy this folder into your game's `mods/` folder as `mods/mobile_pc`, then
+enable it in the mods tab. The folder name must match the manifest `id`.
 
 ## Known issue: the Stadium 2 menu skin
 
